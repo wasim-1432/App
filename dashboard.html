@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            height: 88px;
+            width: 100%;
+            background-color: rgb(249, 177, 4);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            font-weight: bold;
+            font-size: 23px;
+            position: relative;
+        }
+
+        .three-dots {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            right: 20px;
+        }
+
+        .three-dots span {
+            width: 6px;
+            height: 6px;
+            background-color: white; /* navbar color ke hisaab se */
+            border-radius: 50%;
+        }
+
+        .mathmatic {
+            margin: 10px;
+            height: 120px;
+            background-color: rgb(249, 177, 4);
+            border-radius: 5px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            margin-top: 23px;
+        }
+
+        .image-1 {
+            margin-top: 13px;
+    height: 92px;
+    width: 73px;
+    position: absolute;
+    right: 20px;
+        }
+
+        .span-1 {
+            margin-top: 10px;
+            color: white;
+            margin-left: 23px;
+            font-family: sans-serif;
+            font-weight: bold;
+        }
+
+        .span-2 {
+            color: white;
+            margin-left: 23px;
+            margin-top: 10px;
+            font-size: 12px;
+        }
+
+        .button-2 {
+            margin-top: 14px;
+            height: 37px;
+            width: 98px;
+            background-color: white;
+            border: none;
+            margin-left: 23px;
+            border-radius: 50px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            Your Learning Space
+            <div class="three-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+
+        <main>
+            <div class="mathmatic">
+                <span class="span-1">Class VII Mathematic</span>
+                <span class="span-2">2 days ago</span>
+                <button class="button-2">Enter</button>
+                <img class="image-1" src="accuracy.png" alt="">
+            </div>
+
+            <div class="mathmatic">
+                <span class="span-1">Class VII Science</span>
+                <span class="span-2">1 Month ago</span>
+                <button class="button-2">Enter</button>
+                <img class="image-1" src="watch.png" alt="">
+            </div>
+
+            <div class="mathmatic">
+                <span class="span-1">Class VII English</span>
+                <span class="span-2">2 Weeks ago</span>
+                <button class="button-2">Enter</button>
+                <img class="image-1" src="english.png" alt="">
+            </div>
+        </main>
+    </div>
+</body>
+</html>
